@@ -1,0 +1,40 @@
+﻿Service Request & Invoice Document
+Document ID: SR-2026-11847
+Issue Date: 22-Nov-2026
+Customer Information
+Customer: Olivia Martinez
+Company: Horizon Biotech Analytics LLC
+Email: olivia.martinez@hbanalytics.com
+Phone: +1-415-555-7821
+Service Summary
+Annual calibration and preventive maintenance of laboratory imaging equipment performed at the San Diego facility.
+Item
+Qty
+Optical Sensor Calibration
+3
+Unit Price
+Total
+$420.00
+$1,260.00
+Firmware Validation
+2
+$310.00
+$620.00
+Emergency Diagnostics
+1
+$185.00
+$185.00
+Subtotal
+$2,065.00
+Tax (8.25%)
+$170.36
+Grand Total
+$2,235.36
+Key Extractable Fields
+Purchase Order: PO-784521-BX | Technician: Marcus Reed | Asset ID: IMG-44A-9921 | Due Date: 15-Dec-2026
+Question Answering Section
+What is the grand total amount? Answer: $2,235.36
+Which company requested the service? Answer: Horizon Biotech Analytics LLC
+Who was the technician? Answer: Marcus Reed
+What is the asset ID? Answer: IMG-44A-9921
+When is the due date? Answer: 15-Dec-2026
